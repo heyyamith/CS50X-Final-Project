@@ -1,0 +1,18 @@
+
+{
+  "manifest_version": 3,
+  "name": "Hydrate & Stand Reminder",
+  "version": "1.0",
+  "description": "Customizable water intake and posture break reminders.",
+  "permissions": ["alarms", "notifications", "storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "icons": {
+    "128": "icon.png"
+  }
+}

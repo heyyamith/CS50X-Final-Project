@@ -1,0 +1,76 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hydrate & Stand</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h2>Hydrate & Stand</h2>
+
+  <div class="card">
+    <p>Water Today: <strong id="waterCount">0</strong> / 8 glasses</p>
+    <button id="addWaterBtn">+1 Glass</button>
+    <button id="resetWaterBtn" class="secondary">Reset</button>
+  </div>
+
+  <div class="card">
+    <label>Water interval (mins):
+      <input type="number" id="waterMins" min="1" value="45">
+    </label>
+    <label>Stand interval (mins):
+      <input type="number" id="standMins" min="1" value="60">
+    </label>
+    <button id="saveBtn">Start / Update Timers</button>
+    <button id="stopBtn" class="secondary">Pause All</button>
+  </div>
+
+  <p id="status"></p>
+  <script src="popup.js"></script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hydrate & Stand</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h2>Hydrate & Stand</h2>
+
+  <div class="card">
+    <div class="progress-header">
+      <span>Water Today: <strong id="waterCount">0</strong> / <strong id="goalDisplay">8</strong></span>
+      <span id="goalBadge"></span>
+    </div>
+    <div class="progress-bar">
+      <div id="progressFill"></div>
+    </div>
+    <div class="btn-row">
+      <button id="addWaterBtn">+1 Glass</button>
+      <button id="resetWaterBtn" class="secondary">Reset</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <label>Daily goal (glasses):
+      <input type="number" id="dailyGoal" min="1" max="30" value="8">
+    </label>
+    <label>Water interval (mins):
+      <input type="number" id="waterMins" min="1" value="45">
+    </label>
+    <label>Stand interval (mins):
+      <input type="number" id="standMins" min="1" value="60">
+    </label>
+    <div class="btn-row">
+      <button id="saveBtn">Save & Start</button>
+      <button id="stopBtn" class="secondary">Pause All</button>
+    </div>
+  </div>
+
+  <p id="status"></p>
+  <script src="popup.js"></script>
+</body>
+</html>
